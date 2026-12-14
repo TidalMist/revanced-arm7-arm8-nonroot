@@ -3,6 +3,7 @@ enable-module-update = false
 parallel-jobs = 1
 
 [MaterialYou-rvx-anddea]
+enabled = false
 app-name = "og-material-you"
 patches-source = "anddea/revanced-patches"
 patches-version = "dev"
@@ -18,6 +19,7 @@ excluded-patches = ""
 remove-rv-integrations-checks = false
 
 [Darker-MaterialYou-rvx-anddea]
+enabled = false
 app-name = "da-rker-matterialyou"
 patches-source = "anddea/revanced-patches"
 patches-version = "dev"
@@ -34,6 +36,7 @@ excluded-patches = ""
 remove-rv-integrations-checks = false
 
 [Black-rvx-anddea]
+enabled = false
 app-name = "og-black"
 patches-source = "anddea/revanced-patches"
 patches-version = "dev"
@@ -50,6 +53,7 @@ excluded-patches = ""
 remove-rv-integrations-checks = false
 
 [Dark-rvx-anddea]
+enabled = false
 app-name = "og-dark"
 patches-source = "anddea/revanced-patches"
 patches-version = "dev"
@@ -66,6 +70,7 @@ excluded-patches = ""
 remove-rv-integrations-checks = false
 
 [Grey-rvx-anddea]
+enabled = false
 app-name = "grey"
 patches-source = "anddea/revanced-patches"
 patches-version = "dev"
@@ -152,6 +157,7 @@ included-patches = "'Disable Play Store updates'"
 excluded-patches = "'Change header' 'Custom branding'"
 
 [MaterialYou-rv]
+enabled = false
 app-name = "materiialyou"
 cli-source = "ReVanced/revanced-cli"
 build-mode = "apk"
@@ -165,6 +171,7 @@ included-patches = "'Change version code'"
 excluded-patches = "'Change header' 'Custom branding'"
 
 [Darker-MaterialYou-rv]
+enabled = false
 app-name = "d-arker-materiiialyou"
 cli-source = "ReVanced/revanced-cli"
 build-mode = "apk"
@@ -178,6 +185,7 @@ included-patches = "'Change version code'"
 excluded-patches = "'Change header' 'Custom branding'"
 
 [Black-rv]
+enabled = false
 app-name = "blaack"
 cli-source = "ReVanced/revanced-cli"
 build-mode = "apk"
@@ -191,6 +199,7 @@ included-patches = "'Change version code'"
 excluded-patches = "'Change header' 'Custom branding'"
 
 [Dark-rv]
+enabled = false
 app-name = "daark"
 cli-source = "ReVanced/revanced-cli"
 build-mode = "apk"
@@ -204,6 +213,7 @@ included-patches = "'Change version code'"
 excluded-patches = "'Change header' 'Custom branding'"
 
 [Grey-rv]
+enabled = false
 app-name = "grrey"
 cli-source = "ReVanced/revanced-cli"
 build-mode = "apk"
